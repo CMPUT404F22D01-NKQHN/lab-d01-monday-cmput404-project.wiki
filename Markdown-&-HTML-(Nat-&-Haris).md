@@ -1,3 +1,0 @@
-- Added and tested markdown functionality
-- Fixed text/plain posting 
-- Fixed network error with text/plain
